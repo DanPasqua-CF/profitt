@@ -17,7 +17,7 @@
 <header class="site-header">
   <div class="container site-header__inner">
     <a href="./" class="logo" aria-label="Home">
-      <img src="img/profitt.jpeg" alt="PRO-FITT logo" class="logo__mark logo__image">
+      <img src="<?php echo esc_url(get_theme_file_uri('/img/profitt.jpeg')); ?>" alt="PRO-FITT logo" class="logo__mark logo__image">
     </a>
 
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
